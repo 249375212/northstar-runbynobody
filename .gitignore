@@ -1,0 +1,4 @@
+# 凭证与私有链接永不入库
+credentials.json
+*.key
+.env
